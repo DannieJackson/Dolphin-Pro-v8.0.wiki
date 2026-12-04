@@ -74,20 +74,5 @@ Accessibility: Consider applicable accessibility requirements, including ADA, Se
 Incremental Refactor (Recommended): Upgrade module-by-module to reduce outage risk.
 Full Rebuild: For a larger team, consider re-platforming to a modern framework and migrating Dolphin data with ETL scripts.
 
-Summary Table
-Area	                 Key Actions	Focus
-PHP/Server	Upgrade PHP and refactor legacy code	Supported PHP, strict typing, Composer
-Database	Secure and modernize the schema	InnoDB, appropriate indexes
-Security	Password hashing, validation, CSP, HTTPS	Secure handling of input and output
-Frontend/UX	Responsive, accessible, mobile-first	Semantic HTML, CSS Grid/Flexbox
-JavaScript	Modern, modular JavaScript	Modular assets and lazy loading
-API	Add a secure API if there is a real use case	Mobile and integration support
-DevOps	CI/CD, backups, monitoring	Repeatable deployments and rollback
-Compliance	Privacy and accessibility review	Data rights and informed consent
-Resources & Recommendations
-OWASP Secure Coding Practices
-MDN Responsive Design
-Bootstrap Migration Guide
-WAI WCAG Checklist
 
 Bottom line: Prioritize security, accessibility, mobile usability, and a maintainable migration path. Start with an audit and a working test environment before changing the production site. Upgrade or replace the platform incrementally, and validate compatibility with Dolphin’s modules and customizations at each step.
