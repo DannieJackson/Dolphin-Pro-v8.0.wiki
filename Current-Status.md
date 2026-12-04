@@ -1,6 +1,8 @@
 This details some things this project must do in order to set goals to achieve the vision:
 
 1. Pin a clear scope and status document that separates work in progress from work not yet started.
+   Much of this is expressed in [Vision of Updating Dolphin](https://github.com/DannieJackson/Dolphin-Pro-v8.0/wiki/Vision-of-Updating-Dolphin), which is       the work that is yet to be done at this point, when each thing is completed, it will be checked off with a check mark✔️
+   What is currently being worked on here will be indicated in the Vision of Updating Dolphin page at this wiki.
 2. Publish a supported PHP, database, browser, and server matrix.
 3. Identify the license and contributor terms, especially before accepting module or third-party code.
     I doubt that anyone would want to add modules because Dolphin pretty well has what people typically want, 
